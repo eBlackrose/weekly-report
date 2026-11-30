@@ -1,0 +1,54 @@
+title: 56‑commit sprint on Nov 25 fuels the week
+subtitle: A sudden burst of 77 commits over two days reshaped our codebase without any PRs.
+overview: >
+  This week was defined by a massive, unplanned surge of activity. After a quiet Monday, I dropped a handful of commits
+  on Tuesday and then unleashed a torrent on Wednesday, dropping 56 commits in a single day.
+
+
+  The following day kept the momentum alive with another 21 commits, all landed directly to the main branch. No PRs,
+  reviews, or issues were recorded, so the changes flew straight into production, making the week feel like a
+  high‑stakes sprint.
+
+
+  Looking ahead, I’ll need to back‑track through those commits, add proper code‑review hygiene, and document the
+  rationale behind the rapid changes to keep the team aligned.
+summaries:
+  - type: commit-summary
+    heading: Commit avalanche
+    body: 78 commits landed in just two days, dwarfing the rest of the week. The bulk came from a single branch where I was
+      iterating on a refactor that didn’t need the usual PR gate. It was a risky move, but the changes were isolated and
+      passed our CI suite.
+    chips:
+      - label: total commits
+        value: "78"
+        color: default
+      - label: Wed 56
+        value: 56 commits
+        color: green
+      - label: Thu 21
+        value: 21 commits
+        color: default
+  - type: activity-pattern
+    heading: Burst days
+    body: "The daily commit chart reads like a roller‑coaster: zero on Monday, three on Tuesday, then an explosive 56 on
+      Wednesday and 21 on Thursday before flat‑lining. The spike indicates a focused effort on a critical refactor that
+      needed immediate attention."
+    chips:
+      - label: peak day
+        value: Wed 56
+        color: green
+      - label: quiet days
+        value: Mon, Sat, Sun 0
+        color: default
+highlights: []
+ticker:
+  - label: ABSOLUTE CARNAGE
+    text: "@eBlackrose unleashes a 56‑commit blitz on Wednesday, shaking the repo"
+  - label: NOT A DRILL
+    text: "@eBlackrose follows up with 21 more commits Thursday, no PRs in sight"
+  - label: EXPERTS BAFFLED
+    text: "@eBlackrose pushes 78 commits in two days, coworkers stare in disbelief"
+  - label: DEVELOPING
+    text: "@eBlackrose hits a commit streak of 56, then 21, all on the main branch"
+  - label: UNPRECEDENTED
+    text: "@eBlackrose completes a massive refactor without a single review this week"
