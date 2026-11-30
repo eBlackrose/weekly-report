@@ -14,6 +14,24 @@
       <height>630</height>
     </image>
     <item>
+      <title>56‑commit sprint on Nov 25 fuels the week</title>
+      <link>https://eBlackrose.github.io/weekly-report/2026/W48/</link>
+      <guid isPermaLink="true">https://eBlackrose.github.io/weekly-report/2026/W48/</guid>
+      <description>A sudden burst of 77 commits over two days reshaped our codebase without any PRs.
+
+This week was defined by a massive, unplanned surge of activity. After a quiet Monday, I dropped a handful of commits on Tuesday and then unleashed a torrent on Wednesday, dropping 56 commits in a single day.
+
+The following day kept the momentum alive with another 21 commits, all landed directly to the main branch. No PRs, reviews, or issues were recorded, so the changes flew straight into production, making the week feel like a high‑stakes sprint.
+
+Looking ahead, I’ll need to back‑track through those commits, add proper code‑review hygiene, and document the rationale behind the rapid changes to keep the team aligned.
+
+
+Commits: 78, PRs: 0, Reviews: 0</description>
+      <pubDate>Mon, 30 Nov 2026 09:00:00 GMT</pubDate>
+      <enclosure url="https://eBlackrose.github.io/weekly-report/2026/W48/og.png" type="image/png" length="0" />
+      <media:content url="https://eBlackrose.github.io/weekly-report/2026/W48/og.png" medium="image" type="image/png" width="1200" height="630" />
+    </item>
+    <item>
       <title>Silence in the Repo: A Week of Zero Commits</title>
       <link>https://eBlackrose.github.io/weekly-report/2026/W47/</link>
       <guid isPermaLink="true">https://eBlackrose.github.io/weekly-report/2026/W47/</guid>
