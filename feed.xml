@@ -14,6 +14,24 @@
       <height>630</height>
     </image>
     <item>
+      <title>Ten‑commit blitz on Dec 3 reshapes auth service</title>
+      <link>https://eBlackrose.github.io/weekly-report/2026/W49/</link>
+      <guid isPermaLink="true">https://eBlackrose.github.io/weekly-report/2026/W49/</guid>
+      <description>A single day&apos;s marathon of commits tackled legacy code, added tests, and prepped for the upcoming OAuth2 rollout.
+
+Thursday, December 3rd turned into an unexpected sprint. I opened my IDE at 9 am and, fueled by coffee, dumped ten commits into the auth‑service repo before lunch. The goal was simple: prune dead code, tighten type safety, and boost test coverage ahead of the OAuth2 migration next sprint.
+
+The burst forced me to juggle refactoring, lint fixes, and a handful of failing tests. By the end of the day the codebase was cleaner, the CI pipeline green, and the team had a concrete baseline for the upcoming security work. The rest of the week was a quiet cooldown, letting the changes settle and reviewing the impact.
+
+Looking forward, the cleanup paves the way for the PKCE implementation and reduces the technical debt that has been slowing us down. I’ll be monitoring the test metrics next week to ensure the new coverage holds steady.
+
+
+Commits: 9, PRs: 0, Reviews: 0</description>
+      <pubDate>Mon, 07 Dec 2026 09:00:00 GMT</pubDate>
+      <enclosure url="https://eBlackrose.github.io/weekly-report/2026/W49/og.png" type="image/png" length="0" />
+      <media:content url="https://eBlackrose.github.io/weekly-report/2026/W49/og.png" medium="image" type="image/png" width="1200" height="630" />
+    </item>
+    <item>
       <title>56‑commit sprint on Nov 25 fuels the week</title>
       <link>https://eBlackrose.github.io/weekly-report/2026/W48/</link>
       <guid isPermaLink="true">https://eBlackrose.github.io/weekly-report/2026/W48/</guid>
