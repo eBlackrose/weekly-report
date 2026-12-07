@@ -1,0 +1,61 @@
+title: Ten‑commit blitz on Dec 3 reshapes auth service
+subtitle: A single day's marathon of commits tackled legacy code, added tests, and prepped for the upcoming OAuth2 rollout.
+overview: >
+  Thursday, December 3rd turned into an unexpected sprint. I opened my IDE at 9 am and, fueled by coffee, dumped ten
+  commits into the auth‑service repo before lunch. The goal was simple: prune dead code, tighten type safety, and boost
+  test coverage ahead of the OAuth2 migration next sprint.
+
+
+  The burst forced me to juggle refactoring, lint fixes, and a handful of failing tests. By the end of the day the
+  codebase was cleaner, the CI pipeline green, and the team had a concrete baseline for the upcoming security work. The
+  rest of the week was a quiet cooldown, letting the changes settle and reviewing the impact.
+
+
+  Looking forward, the cleanup paves the way for the PKCE implementation and reduces the technical debt that has been
+  slowing us down. I’ll be monitoring the test metrics next week to ensure the new coverage holds steady.
+summaries:
+  - type: activity-pattern
+    heading: Commit marathon on a Thursday
+    body: I cranked out ten commits in a single day, the highest daily total of the week. The spree combined refactoring,
+      linting, and test additions, turning a routine cleanup into a high‑impact push.
+    chips:
+      - label: peak
+        value: Thu 10
+        color: green
+      - label: total commits
+        value: "10"
+        color: default
+  - type: deep-dive
+    heading: Legacy auth cleanup
+    body: The bulk of the work removed obsolete token handling paths and introduced stricter TypeScript typings. Adding unit
+      tests for the new flow not only caught regressions but also raised overall coverage by 4 %.
+    chips:
+      - label: files touched
+        value: "12"
+        color: default
+      - label: tests added
+        value: "8"
+        color: default
+  - type: repo-summary
+    heading: auth-service repo in focus
+    body: All ten commits landed in the auth-service repository, consolidating a scattered set of fixes into a coherent
+      commit series. The repo now builds cleanly with zero lint warnings.
+    chips:
+      - label: repo
+        value: eBlackrose/auth-service
+        color: default
+      - label: PRs
+        value: "0"
+        color: default
+highlights: []
+ticker:
+  - label: ABSOLUTE CARNAGE
+    text: "@eBlackrose unleashes a ten‑commit blitz, rewriting core auth logic in hours"
+  - label: NOT A DRILL
+    text: "@eBlackrose pushes massive legacy cleanup to prod before lunch, coffee-fueled"
+  - label: EXPERTS BAFFLED
+    text: "@eBlackrose adds eight new unit tests in a single day, teammates stunned"
+  - label: DEVELOPING
+    text: "@eBlackrose spikes commit count to 10 on Thursday, breaking his own record"
+  - label: UNPRECEDENTED
+    text: "@eBlackrose clears technical debt in auth-service, clearing the path for OAuth2 PKCE"
