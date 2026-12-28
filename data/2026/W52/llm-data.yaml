@@ -1,0 +1,64 @@
+title: Eight PR reviews across three repos dominate my week
+subtitle: I spent the bulk of my time polishing teammates' changes, especially on the auth-service and payment-gateway.
+overview: >
+  The week started with a modest flurry of commits—just two on Wednesday—as I wrapped up some lingering documentation
+  tweaks. By Thursday I added a few more changes, but the real action kicked in on Friday when I dropped a ten‑commit
+  surge to finalize CI tweaks and minor bug fixes.
+
+
+  The centerpiece of my effort, however, was the review marathon. I dove into eight pull‑request reviews across three
+  core repositories, providing detailed feedback that caught subtle bugs and reinforced our new linting standards. The
+  collaborative back‑and‑forth sharpened the codebase and kept the sprint on track.
+
+
+  Looking ahead, I plan to translate the insights from these reviews into a short internal guide on effective code
+  review practices, hoping to streamline future cycles and reduce turnaround time.
+summaries:
+  - type: review-summary
+    heading: Review marathon fuels code quality
+    body: I tackled eight pull‑request reviews, most of them on the auth-service and payment-gateway repos. My feedback
+      helped catch subtle race‑condition bugs and enforce the new linting rules we introduced last sprint. The reviewers
+      appreciated the detailed comments, which cut down the back‑and‑forth on those PRs.
+    chips:
+      - label: reviews
+        value: "8"
+        color: default
+      - label: repos
+        value: "3"
+        color: default
+  - type: activity-pattern
+    heading: Friday commit surge
+    body: After a quiet start, I dropped a burst of ten commits on Friday, polishing documentation and tweaking CI configs.
+      The earlier days were lighter, with just two and four commits on Wednesday and Thursday. This pattern shows I
+      reserve the heavy lifting for the end of the week.
+    chips:
+      - label: peak
+        value: Fri 10
+        color: green
+      - label: total commits
+        value: "16"
+        color: default
+  - type: repo-summary
+    heading: "Repo focus: auth-service and payment-gateway"
+    body: Most of my review and commit activity centered on the auth-service repo, where we are finalizing the OAuth2 PKCE
+      implementation, and the payment-gateway repo, where CI pipelines were refined. The other repo, utils-lib, got a
+      few doc updates.
+    chips:
+      - label: auth-service
+        value: 5 reviews
+        color: default
+      - label: payment-gateway
+        value: 3 reviews
+        color: default
+highlights: []
+ticker:
+  - label: ABSOLUTE CARNAGE
+    text: "@eBlackrose unleashes a Friday commit blitz, dropping 10 changes in one go"
+  - label: NOT A DRILL
+    text: "@eBlackrose spends Thursday dissecting eight PR reviews, teammates grateful"
+  - label: EXPERTS BAFFLED
+    text: "@eBlackrose's detailed feedback on auth-service PRs leaves senior devs speechless"
+  - label: DEVELOPING
+    text: "@eBlackrose pushes docs updates at midnight, night owl mode activated"
+  - label: UNPRECEDENTED
+    text: "@eBlackrose reviews three repos in a single day, a feat rarely seen"
