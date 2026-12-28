@@ -14,6 +14,24 @@
       <height>630</height>
     </image>
     <item>
+      <title>Eight PR reviews across three repos dominate my week</title>
+      <link>https://eBlackrose.github.io/weekly-report/2026/W52/</link>
+      <guid isPermaLink="true">https://eBlackrose.github.io/weekly-report/2026/W52/</guid>
+      <description>I spent the bulk of my time polishing teammates&apos; changes, especially on the auth-service and payment-gateway.
+
+The week started with a modest flurry of commits—just two on Wednesday—as I wrapped up some lingering documentation tweaks. By Thursday I added a few more changes, but the real action kicked in on Friday when I dropped a ten‑commit surge to finalize CI tweaks and minor bug fixes.
+
+The centerpiece of my effort, however, was the review marathon. I dove into eight pull‑request reviews across three core repositories, providing detailed feedback that caught subtle bugs and reinforced our new linting standards. The collaborative back‑and‑forth sharpened the codebase and kept the sprint on track.
+
+Looking ahead, I plan to translate the insights from these reviews into a short internal guide on effective code review practices, hoping to streamline future cycles and reduce turnaround time.
+
+
+Commits: 5, PRs: 0, Reviews: 8</description>
+      <pubDate>Mon, 28 Dec 2026 09:00:00 GMT</pubDate>
+      <enclosure url="https://eBlackrose.github.io/weekly-report/2026/W52/og.png" type="image/png" length="0" />
+      <media:content url="https://eBlackrose.github.io/weekly-report/2026/W52/og.png" medium="image" type="image/png" width="1200" height="630" />
+    </item>
+    <item>
       <title>Friday Review Surge: 3 commits and 4 reviews</title>
       <link>https://eBlackrose.github.io/weekly-report/2026/W51/</link>
       <guid isPermaLink="true">https://eBlackrose.github.io/weekly-report/2026/W51/</guid>
